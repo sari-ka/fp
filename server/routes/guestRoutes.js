@@ -4,7 +4,7 @@ const jwt = require('jsonwebtoken');
 const Admin = require('../models/Admin');
 const User = require('../models/User');
 const Internship = require('../models/Internship');
-
+const auth = require('../middleware/auth');
 const JWT_SECRET = process.env.JWT_SECRET;
 
 
@@ -33,8 +33,12 @@ router.post('/login', async (req, res) => {
 });
 
 // Guest dashboard route
-router.get('/guest-dashboard', async (req, res) => {
+router.get('/guest-dashboard',auth, async (req, res) => {
   try {
+    if (req.user.role !== "guest") {
+  return res.status(403).json({ message: "Guest only" });
+}
+
     const now = new Date();
 
     // Find ongoing internships based on starting and ending dates only

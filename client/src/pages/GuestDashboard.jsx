@@ -276,7 +276,7 @@ const GuestDashboard = () => {
           >
             View Interns Report
           </a>
-          <LogoutButton onClick={handleLogout}>Logout</LogoutButton>
+          <LogoutButton onClick={handleLogout}>Go Back</LogoutButton>
         </Sidebar>
 
         <Details>

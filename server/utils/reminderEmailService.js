@@ -34,14 +34,14 @@ async function sendFeedbackEmailReminders() {
         subject: 'Feedback Reminder for Internship',
         text: `Hi ${user.name},
 
-Hope you’re doing well!
+        Hope you’re doing well!
 
-This is a gentle reminder to submit your feedback for your recently completed internship at ${internship.organizationName}. Your feedback helps us improve the internship experience.
+        This is a gentle reminder to submit your feedback for your recently completed internship at ${internship.organizationName}. Your feedback helps us improve the internship experience.
 
-Please login to your portal and fill the feedback form.
+        Please login to your portal and fill the feedback form.
 
-Regards,
-Internship Cell`
+        Regards,
+        Internship Cell`
       };
 
       try {

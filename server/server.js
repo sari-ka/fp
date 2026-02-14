@@ -86,6 +86,7 @@ app.use('/auth', authRoutes);
 app.use('/api/user', userRoutes);
 app.use('/api/organization', organizationRoutes);
 app.use('/guest', guestRoutes);
+app.use("/admin/ai", require("./routes/adminAI.routes"));
 
 const PORT = process.env.PORT || 6131;
 app.listen(PORT, () => console.log(` Server running on port ${PORT}`));
